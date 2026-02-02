@@ -1,0 +1,416 @@
+/* --- CSS MURNI (GABUNGAN) --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+body {
+  background-color: #f9fafb;
+  color: #333;
+  padding-top: 60px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* WARNA KHAS */
+.muh-gradient {
+  background: linear-gradient(135deg, #1a4208 0%, #1e3a8a 100%);
+}
+.text-overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 100%);
+}
+
+/* HEADER */
+nav {
+  background: linear-gradient(135deg, #1a4208 0%, #1e3a8a 100%);
+  padding: 20px 0;
+  position: fixed; /* selalu di atas */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease; /* transisi halus */
+}
+.flex-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.brand-name {
+  font-size: 14px;
+  font-weight: 900;
+  color: #f0fdf4;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0 auto;
+}
+.nav-menu a {
+  position: relative;
+  font-size: 11px;
+  font-weight: 900;
+  color: #f0fdf4;
+  text-transform: uppercase;
+}
+.nav-menu a.active {
+  color: #86efac;
+}
+.nav-menu a:hover {
+  color: #86efac;
+}
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #86efac;
+  transition: width 0.3s ease;
+}
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* Tombol kanan */
+.nav-right {
+  display: flex;
+  gap: 10px;
+}
+.btn-login{
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 10px;
+  font-weight: 900;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+.btn-login { background: #2563eb; }
+.btn-login:hover { background: #3b82f6; }
+.btn-signin:hover { background: #2e7d32; }
+
+/* Judul Halaman */
+.page-title {
+  text-align:center;
+  margin: 40px 0;
+  font-weight:900;
+  color:#003d4d;
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+/* AUM SELECTOR */
+.aum-header-nav {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 30px 0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border: 1px solid #eee;
+}
+.aum-btn {
+  padding: 8px 16px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #003d4d;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+.aum-btn:hover { background: #008148; color: white; }
+
+/* GRID AUM */
+.aum-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 60px;
+}
+.aum-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+.aum-card:hover { transform: translateY(-10px); }
+.aum-card img { width: 100%; height: 180px; object-fit: cover; }
+.aum-card-content { padding: 20px; }
+.aum-card-content h3 { font-size: 16px; font-weight: 800; color: #003d4d; margin-bottom: 10px; }
+.aum-card-content p { font-size: 13px; color: #666; margin-bottom: 15px; line-height: 1.6; }
+.btn-detail { font-size: 11px; font-weight: 900; color: #008148; text-transform: uppercase; }
+.btn-detail:hover { color: #003d4d; }
+
+
+
+/* FOOTER */
+footer {
+  margin-top: 80px;
+  padding: 60px 0 30px;
+  color: white;
+}
+.footer-top {
+  text-align: left;
+  margin-bottom: 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 40px;
+}
+.footer-col h5 {
+  font-size: 11px;
+  opacity: 0.5;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+.footer-col ul { list-style: none; }
+.footer-col li {
+  font-size: 10px;
+  font-weight: 900;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+.footer-col a {
+  color: white;
+  opacity: 0.8;
+}
+.footer-col a:hover {
+  opacity: 1;
+  color: #86efac;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nav-menu { display: none; }
+}
+
+/* ================================================= */
+/* === TAMBAHAN KHUSUS HALAMAN PROGRAM WAKAF === */
+/* ================================================= */
+
+.wakaf-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.accent { 
+    height: 24px; 
+    width: 6px; 
+    background: #f97316; 
+}
+
+.wakaf-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.wakaf-title h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1f2937;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Pakai accent yang SUDAH ADA, tidak menimpa */
+.wakaf-title .accent {
+  height: 30px;
+}
+
+/* Grid Program */
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+/* Card Program */
+.program-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.program-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.program-card-body {
+  padding: 20px;
+}
+
+.program-card-body h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #1a4208;
+}
+
+.program-card-body p {
+  font-size: 13px;
+  color: #667085;
+  margin-bottom: 20px;
+}
+
+/* Tag Wakaf (aman, tidak override global) */
+.program-card .tag {
+  background: #ea580c;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* Tombol Wakaf */
+.btn-wakaf-outline {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 2px solid #1a4208;
+  color: #1a4208;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn-wakaf-outline:hover {
+  background: #1a4208;
+  color: white;
+}
+
+/* Responsive Wakaf */
+@media (max-width: 768px) {
+  .wakaf-title h2 {
+    font-size: 20px;
+  }
+}
+
+.wakaf-laporan {
+  margin-top: 60px;
+}
+
+/* Table Wrapper */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Table */
+.wakaf-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  font-size: 13px;
+}
+
+.wakaf-table thead {
+  background: #f3f4f6;
+}
+
+.wakaf-table th,
+.wakaf-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.wakaf-table th {
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #003d4d;
+}
+
+.wakaf-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Status Badge */
+.status-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 10px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.status-pill.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-pill.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Catatan bawah */
+.wakaf-note {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.wakaf-note p {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+  .wakaf-table th,
+  .wakaf-table td {
+    font-size: 11px;
+    padding: 10px;
+  }
+}

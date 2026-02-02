@@ -1,0 +1,376 @@
+/* --- CSS MURNI (Keuangan) --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+body {
+  background-color: #f4f7f6;
+  color: #333;
+  padding-top: 60px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* GRADIENT */
+.muh-gradient {
+  background: linear-gradient(135deg, #1a4208 0%, #1e3a8a 100%);
+}
+
+/* HEADER */
+nav {
+  background: linear-gradient(135deg, #1a4208 0%, #1e3a8a 100%);
+  padding: 20px 0;
+  position: fixed; /* selalu di atas */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease; /* transisi halus */
+}
+.flex-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.brand-name {
+  font-size: 14px;
+  font-weight: 900;
+  color: #f0fdf4;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0 auto;
+}
+.nav-menu a {
+  position: relative;
+  font-size: 11px;
+  font-weight: 900;
+  color: #f0fdf4;
+  text-transform: uppercase;
+}
+.nav-menu a.active {
+  color: #86efac;
+}
+.nav-menu a:hover {
+  color: #86efac;
+}
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #86efac;
+  transition: width 0.3s ease;
+}
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* Tombol kanan */
+.nav-right {
+  display: flex;
+  gap: 10px;
+}
+.btn-login{
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 10px;
+  font-weight: 900;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+.btn-login {
+  background: #2563eb;
+}
+.btn-login:hover {
+  background: #3b82f6;
+}
+.btn-signin:hover {
+  background: #2e7d32;
+}
+
+/* AUM SELECTOR NAVIGATION */
+.aum-header-nav {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 25px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+  border: 1px solid #eee;
+}
+.aum-btn {
+  padding: 6px 12px;
+  background: #f9fafb;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #4b5563;
+  border: 1px solid #e5e7eb;
+}
+.aum-btn:hover {
+  background: #008148;
+  color: white;
+  border-color: #008148;
+}
+
+
+/* FOOTER */
+footer {
+  margin-top: 80px;
+  padding: 60px 0 30px;
+  color: white;
+}
+.footer-top {
+  text-align: left;
+  margin-bottom: 40px;
+}
+.footer-slogan {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-top: 15px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 40px;
+}
+.footer-col h5 {
+  font-size: 11px;
+  opacity: 0.5;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+.footer-col ul {
+  list-style: none;
+}
+.footer-col li {
+  font-size: 10px;
+  font-weight: 900;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+.footer-col a {
+  color: white;
+  opacity: 0.8;
+}
+.footer-col a:hover {
+  opacity: 1;
+  color: #86efac;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: 50px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom p {
+  font-size: 9px;
+  opacity: 0.4;
+}
+.footer-bottom button {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+  .report-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.page-title {
+  text-align:center;
+  margin: 40px 0;
+  font-weight:900;
+  color:#003d4d;
+  font-size: 32px;
+  text-transform: uppercase;
+}
+.wakaf-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.wakaf-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.wakaf-title h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1f2937;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.accent {
+    height: 24px;
+    width: 6px;
+    background: #f97316;
+}
+
+.finance-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #1e3a8a;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.stat-card h4 {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #6b7280;
+    margin-bottom: 5px;
+}
+
+.stat-card .amount {
+    font-size: 18px;
+    font-weight: 900;
+    color: #1f2937;
+}
+
+.intro-wakaf {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    margin-bottom: 40px;
+}
+
+.intro-wakaf h3 {
+    color: #1a4208;
+    margin-bottom: 20px;
+    font-weight: 800;
+    font-size: 22px;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    background: white;
+    border-radius: 15px;
+    border: 1px solid #eee;
+}
+
+.wakaf-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.wakaf-table th {
+    background: #f9fafb;
+    padding: 15px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #6b7280;
+    border-bottom: 2px solid #eee;
+}
+
+.wakaf-table td {
+    padding: 15px;
+    font-size: 13px;
+    border-bottom: 1px solid #f3f4f6;
+    color: #374151;
+}
+
+.status-pill {
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.status-pill.success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-pill.pending {
+    background: #fef9c3;
+    color: #a16207;
+}
+
+.btn-wakaf-outline {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 2px solid #1a4208;
+    color: #1a4208;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 900;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-wakaf-outline:hover {
+    background: #397e19;
+    color: white;
+}

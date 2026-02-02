@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUM 1</title>
+    <link rel="stylesheet" href="Css_AUM_K/aum1.css" />
+    <link rel="stylesheet" href="../branda/main.css" />
+    <script src="../branda/main.js"></script>
+    <!-- gunakan style.css yang sama dengan index -->
+  </head>
+  <body>
+    <!-- HEADER sama dengan index -->
+    <nav>
+      <div class="container flex-row">
+        <div class="nav-left">
+          <a href="index.html" class="logo-wrap">
+            <img src="/wakaf/logo.jpg" height="32" alt="Logo" />
+            <span class="brand-name">Muhammadiyah</span>
+          </a>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="../index.html">KABAR</a></li>
+          <li><a href="../wakaf.html">WAKAF</a></li>
+          <li><a href="../keuangan.html" class="active">KEUANGAN</a></li>
+          <li><a href="../tokoh.html">TOKOH</a></li>
+        </ul>
+        <div class="nav-right">
+          <button
+            class="btn-login"
+            onclick="window.location.href = 'login.html'"
+          >
+            ➜ LOGIN
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ISI KHUSUS WAKAF -->
+    <main class="container">
+      <h1 class="page-title">Keuangan AUM 1</h1>
+
+      <div class="aum-header-nav">
+        <a href="aum1.html" class="aum-btn">AUM 1</a>
+        <a href="aum2.html" class="aum-btn">AUM 2</a>
+        <a href="aum3.html" class="aum-btn">AUM 3</a>
+        <a href="aum4.html" class="aum-btn">AUM 4</a>
+        <a href="aum5.html" class="aum-btn">AUM 5</a>
+        <a href="aum6.html" class="aum-btn">AUM 6</a>
+        <a href="aum7.html" class="aum-btn">AUM 7</a>
+        <a href="aum8.html" class="aum-btn">AUM 8</a>
+        <a href="aum9.html" class="aum-btn">AUM 9</a>
+      </div>
+
+      <section class="wakaf-container">
+        <div class="wakaf-title">
+          <div class="accent"></div>
+          <h2>Laporan Keuangan Januari 2026</h2>
+        </div>
+
+        <div class="finance-stats">
+          <div class="stat-card" style="border-left-color: #1e3a8a">
+            <h4>Total Saldo Kas</h4>
+            <div class="amount">Rp 45.250.000</div>
+          </div>
+          <div class="stat-card" style="border-left-color: #10b981">
+            <h4>Pemasukan (Bulan Ini)</h4>
+            <div class="amount">Rp 12.800.000</div>
+          </div>
+          <div class="stat-card" style="border-left-color: #ef4444">
+            <h4>Pengeluaran (Bulan Ini)</h4>
+            <div class="amount">Rp 5.400.000</div>
+          </div>
+        </div>
+
+        <div class="intro-wakaf" style="padding: 20px">
+          <h3 style="font-size: 16px; margin-bottom: 20px">
+            Rincian Arus Kas Terakhir
+          </h3>
+          <div class="table-responsive">
+            <table class="wakaf-table">
+              <thead>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Keterangan Transaksi</th>
+                  <th>Kategori</th>
+                  <th>Status</th>
+                  <th>Nominal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>15/01/2026</td>
+                  <td>Infaq Shalat Jumat (Minggu II)</td>
+                  <td>Sosial/Masjid</td>
+                  <td><span class="status-pill success">Masuk</span></td>
+                  <td style="color: #10b981; font-weight: bold">
+                    + Rp 3.200.000
+                  </td>
+                </tr>
+                <tr>
+                  <td>12/01/2026</td>
+                  <td>Pembayaran Listrik & Internet Kantor</td>
+                  <td>Operasional</td>
+                  <td>
+                    <span
+                      class="status-pill pending"
+                      style="background: #fee2e2; color: #b91c1c"
+                      >Keluar</span
+                    >
+                  </td>
+                  <td style="color: #ef4444; font-weight: bold">
+                    - Rp 1.150.000
+                  </td>
+                </tr>
+                <tr>
+                  <td>10/01/2026</td>
+                  <td>Donasi Program Sembako Murah</td>
+                  <td>Program Dakwah</td>
+                  <td><span class="status-pill success">Masuk</span></td>
+                  <td style="color: #10b981; font-weight: bold">
+                    + Rp 5.000.000
+                  </td>
+                </tr>
+                <tr>
+                  <td>08/01/2026</td>
+                  <td>Perbaikan Atap Gedung Dakwah</td>
+                  <td>Pemeliharaan</td>
+                  <td>
+                    <span
+                      class="status-pill pending"
+                      style="background: #fee2e2; color: #b91c1c"
+                      >Keluar</span
+                    >
+                  </td>
+                  <td style="color: #ef4444; font-weight: bold">
+                    - Rp 4.250.000
+                  </td>
+                </tr>
+                <tr>
+                  <td>05/01/2026</td>
+                  <td>Sewa Kantin Organisasi</td>
+                  <td>Pendapatan Lain</td>
+                  <td><span class="status-pill success">Masuk</span></td>
+                  <td style="color: #10b981; font-weight: bold">
+                    + Rp 4.600.000
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div
+          style="
+            margin-top: 20px;
+            font-size: 12px;
+            color: #6b7280;
+            font-style: italic;
+          "
+        >
+          * Laporan ini diperbarui secara otomatis setiap ada transaksi yang
+          divalidasi oleh bendahara.
+        </div>
+
+        <div style="margin-top: 40px; display: flex; gap: 15px">
+          <a
+            href="keuangan.html"
+            class="btn-wakaf-outline"
+            style="text-decoration: none; padding: 12px 25px"
+            >Lihat Hasil Audit</a
+          >
+          <a
+            href="anggaran.html"
+            class="btn-wakaf-outline"
+            style="
+              text-decoration: none;
+              border-color: #023cdb;
+            
+              padding: 12px 25px;
+            "
+            >Cek Anggaran 2026</a
+          >
+        </div>
+      </section>
+      <section class="wakaf-container wakaf-laporan">
+        <div class="wakaf-title">
+          <div class="accent"></div>
+          <h2>Laporan Transparansi Dana</h2>
+        </div>
+
+        <div class="table-responsive">
+          <table class="wakaf-table">
+            <thead>
+              <tr>
+                <th>Tanggal</th>
+                <th>Muzakki</th>
+                <th>Program</th>
+                <th>Nominal</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>12/01/2026</td>
+                <td><strong>Bpk. Suherman</strong></td>
+                <td>Wakaf Masjid</td>
+                <td>Rp 2.000.000</td>
+                <td><span class="status-pill success">Diterima</span></td>
+              </tr>
+              <tr>
+                <td>10/01/2026</td>
+                <td><strong>Hamba Allah</strong></td>
+                <td>Wakaf Air Bersih</td>
+                <td>Rp 500.000</td>
+                <td><span class="status-pill success">Diterima</span></td>
+              </tr>
+              <tr>
+                <td>08/01/2026</td>
+                <td><strong>Ibu Siti Aminah</strong></td>
+                <td>Wakaf Pendidikan</td>
+                <td>Rp 1.500.000</td>
+                <td><span class="status-pill pending">Diproses</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wakaf-note">
+          <p>Menampilkan 3 data terbaru dari total 124 donasi.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER sama dengan index -->
+    <footer class="muh-gradient">
+      <div class="container">
+        <div class="footer-top">
+          <img src="/wakaf/logo.jpg" height="70" alt="Logo Muhammadiyah" />
+          <p
+            style="
+              font-size: 12px;
+              font-weight: 900;
+              letter-spacing: 3px;
+              text-transform: uppercase;
+              margin-top: 15px;
+            "
+          >
+            Gerakan Islam Berkemajuan
+          </p>
+        </div>
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h5>Kategori</h5>
+            <ul>
+              <li><a href="#">Kabar</a></li>
+              <li><a href="#">Opini</a></li>
+              <li><a href="hukum-islam.html">Hukum Islam</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Tentang</h5>
+            <ul>
+              <li><a href="#">Sejarah</a></li>
+              <li><a href="#">Brand Guideline</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Layanan</h5>
+            <ul>
+              <li><a href="#">Informasi</a></li>
+              <li><a href="#">KTAM</a></li>
+              <li><a href="#">KHGT</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Ekosistem</h5>
+            <ul>
+              <li><a href="#">Muhammadiyah.id</a></li>
+              <li><a href="#">MASA</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Informasi</h5>
+            <ul>
+              <li><a href="#">Redaksi</a></li>
+              <li><a href="#">Kontak</a></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          style="
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 50px;
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <p style="font-size: 9px; opacity: 0.4">
+            © 2026 Pimpinan Cabang Muhammadiyah Berbah. Sleman, Yogyakarta.
+          </p>
+          <button
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            style="
+              background: rgba(255, 255, 255, 0.1);
+              border: none;
+              color: white;
+              width: 35px;
+              height: 35px;
+              border-radius: 50%;
+              cursor: pointer;
+            "
+          >
+            ▲
+          </button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
